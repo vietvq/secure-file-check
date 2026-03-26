@@ -1,0 +1,54 @@
+{
+  "name": "secure-file-check",
+  "description": "CLI & API for secure file upload validation: check file type (magic bytes, MIME), detect Office macros/malware, audit logging, parallel scanning, and CI/CD integration.",
+  "version": "1.0.4",
+  "type": "module",
+  "main": "./src/validator.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/cli.js",
+    "cli": "node ./bin/cli.js",
+    "prepublishOnly": "node --test"
+  },
+  "bin": {
+    "secure-file-check": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/validator.js"
+  },
+  "keywords": [
+    "file",
+    "mime",
+    "security",
+    "upload",
+    "validation",
+    "cli",
+    "validator",
+    "vba",
+    "office",
+    "scan",
+    "audit",
+    "macros",
+    "security-scanner",
+    "file-scan",
+    "secure-file-check"
+  ],
+  "author": "vietvq",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vietvq/secure-file-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vietvq/secure-file-check/issues"
+  },
+  "homepage": "https://github.com/vietvq/secure-file-check#readme",
+  "license": "MIT"
+}
